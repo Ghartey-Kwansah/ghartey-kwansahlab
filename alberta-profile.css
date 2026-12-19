@@ -1,0 +1,356 @@
+/* Styles for alberta-anning.html only. Keep shared styles.css unchanged. */
+.alberta-profile-page {
+    background: #f7f8fc;
+    color: #25263a;
+}
+
+.alberta-profile-page *,
+.alberta-profile-page *::before,
+.alberta-profile-page *::after {
+    box-sizing: border-box;
+}
+
+.alberta-hero {
+    min-height: 300px;
+    display: flex;
+    align-items: center;
+    padding: 70px max(7vw, 24px);
+    color: #fff;
+    background:
+        linear-gradient(110deg, rgba(27, 27, 50, .96), rgba(43, 43, 82, .84)),
+        url("images/labbg.JPG") center/cover no-repeat;
+}
+
+.alberta-hero-inner {
+    width: min(1120px, 100%);
+    margin: 0 auto;
+}
+
+.alberta-eyebrow,
+.alberta-kicker {
+    margin: 0 0 10px;
+    color: #8d9bd2;
+    font-size: .76rem;
+    font-weight: 800;
+    letter-spacing: .14em;
+    text-transform: uppercase;
+}
+
+.alberta-hero h1 {
+    max-width: 850px;
+    margin: 0;
+    color: #fff;
+    font-size: clamp(2.2rem, 5vw, 3.8rem);
+    line-height: 1.08;
+}
+
+.alberta-subtitle {
+    margin: 15px 0 0;
+    color: #e2e6ff;
+    font-size: 1.12rem;
+    font-weight: 600;
+}
+
+.alberta-main {
+    width: min(1120px, calc(100% - 40px));
+    margin: 0 auto;
+    padding: 25px 0 70px;
+}
+
+.profile-breadcrumb {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+    margin: 0 0 28px;
+    color: #777b91;
+    font-size: .88rem;
+}
+
+.profile-breadcrumb a,
+.alberta-back-link a {
+    color: #394b91;
+    text-decoration: none;
+}
+
+.profile-breadcrumb a:hover,
+.alberta-back-link a:hover {
+    text-decoration: underline;
+}
+
+.alberta-overview {
+    display: grid;
+    grid-template-columns: minmax(250px, 340px) minmax(0, 1fr);
+    gap: clamp(28px, 5vw, 64px);
+    align-items: start;
+    padding: 32px;
+    background: #fff;
+    border: 1px solid #e9eaf2;
+    border-radius: 18px;
+    box-shadow: 0 12px 35px rgba(25, 30, 65, .06);
+}
+
+.alberta-portrait img {
+    display: block;
+    width: 100%;
+    aspect-ratio: 4 / 5;
+    object-fit: cover;
+    object-position: center 25%;
+    border-radius: 13px;
+    background: #eceef5;
+}
+
+.alberta-position {
+    display: grid;
+    gap: 6px;
+    margin-top: 14px;
+    padding: 15px 16px;
+    border-left: 3px solid #5969ad;
+    background: #f3f5fb;
+    color: #62677e;
+    font-size: .88rem;
+    line-height: 1.5;
+}
+
+.alberta-position strong {
+    color: #252b52;
+    font-size: .98rem;
+}
+
+.alberta-bio h2,
+.alberta-section h2,
+.alberta-publications h2 {
+    margin: 0 0 17px;
+    color: #202342;
+    font-size: clamp(1.65rem, 3vw, 2.2rem);
+    line-height: 1.2;
+}
+
+.alberta-bio p:not(.alberta-kicker) {
+    margin: 0 0 16px;
+    color: #5d6175;
+    font-size: 1rem;
+    line-height: 1.8;
+}
+
+.alberta-scholar-link {
+    display: inline-flex;
+    align-items: center;
+    gap: 9px;
+    margin-top: 7px;
+    color: #34488f;
+    font-weight: 750;
+    text-decoration: none;
+}
+
+.alberta-scholar-link:hover {
+    text-decoration: underline;
+}
+
+.alberta-section {
+    margin-top: 64px;
+}
+
+.alberta-section-heading {
+    max-width: 760px;
+    margin-bottom: 23px;
+}
+
+.alberta-section-intro {
+    margin: -4px 0 0;
+    color: #666b80;
+    line-height: 1.7;
+}
+
+.alberta-education-grid,
+.alberta-interest-grid {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 17px;
+}
+
+.alberta-info-card,
+.alberta-interest-card {
+    min-width: 0;
+    padding: 23px;
+    border: 1px solid #e7e9f2;
+    border-radius: 14px;
+    background: #fff;
+}
+
+.alberta-card-index {
+    display: inline-block;
+    margin-bottom: 17px;
+    color: #8791bf;
+    font-size: .8rem;
+    font-weight: 800;
+    letter-spacing: .1em;
+}
+
+.alberta-info-card h3,
+.alberta-interest-card h3,
+.alberta-role-panel h3 {
+    margin: 0 0 9px;
+    color: #292d55;
+    font-size: 1.08rem;
+    line-height: 1.35;
+}
+
+.alberta-info-card p,
+.alberta-interest-card p,
+.alberta-role-panel p {
+    margin: 0;
+    color: #62677c;
+    font-size: .94rem;
+    line-height: 1.65;
+}
+
+.alberta-info-card small {
+    display: block;
+    margin-top: 10px;
+    color: #85899b;
+    line-height: 1.5;
+}
+
+.alberta-interest-grid {
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+}
+
+.alberta-interest-card {
+    border-top: 3px solid #5969ad;
+}
+
+.alberta-thesis-panel {
+    padding: 28px 30px;
+    border-radius: 15px;
+    background: #202342;
+    color: #fff;
+}
+
+.alberta-thesis-label {
+    display: inline-block;
+    margin-bottom: 12px;
+    color: #aeb9ef;
+    font-size: .75rem;
+    font-weight: 800;
+    letter-spacing: .12em;
+    text-transform: uppercase;
+}
+
+.alberta-thesis-panel h3 {
+    max-width: 820px;
+    margin: 0 0 12px;
+    color: #fff;
+    font-size: clamp(1.2rem, 2.4vw, 1.55rem);
+    line-height: 1.4;
+}
+
+.alberta-thesis-panel p {
+    max-width: 800px;
+    margin: 0;
+    color: #d8dbeb;
+    line-height: 1.7;
+}
+
+.alberta-role-panel {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 18px;
+}
+
+.alberta-role-panel > div {
+    padding: 25px;
+    border: 1px solid #e7e9f2;
+    border-radius: 14px;
+    background: #fff;
+}
+
+.alberta-publications {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 28px;
+    margin-top: 64px;
+    padding: 30px;
+    border: 1px solid #e7e9f2;
+    border-radius: 16px;
+    background: #fff;
+}
+
+.alberta-publications > div {
+    max-width: 700px;
+}
+
+.alberta-publications h2 {
+    margin-bottom: 10px;
+}
+
+.alberta-publications p:not(.alberta-kicker) {
+    margin: 0;
+    color: #62677c;
+    line-height: 1.7;
+}
+
+.alberta-publications .alberta-scholar-link {
+    flex: 0 0 auto;
+}
+
+.alberta-back-link {
+    margin-top: 32px;
+    font-weight: 700;
+}
+
+.alberta-profile-page .footer {
+    text-align: center;
+}
+
+@media (max-width: 850px) {
+    .alberta-overview {
+        grid-template-columns: minmax(220px, 280px) minmax(0, 1fr);
+        gap: 28px;
+        padding: 24px;
+    }
+
+    .alberta-interest-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+}
+
+@media (max-width: 640px) {
+    .alberta-hero {
+        min-height: 250px;
+        padding: 55px 22px;
+    }
+
+    .alberta-main {
+        width: min(100% - 28px, 560px);
+        padding-top: 20px;
+    }
+
+    .alberta-overview {
+        grid-template-columns: 1fr;
+        padding: 18px;
+        gap: 25px;
+    }
+
+    .alberta-portrait {
+        width: min(100%, 330px);
+        margin: 0 auto;
+    }
+
+    .alberta-education-grid,
+    .alberta-interest-grid,
+    .alberta-role-panel {
+        grid-template-columns: 1fr;
+    }
+
+    .alberta-section {
+        margin-top: 48px;
+    }
+
+    .alberta-publications {
+        align-items: flex-start;
+        flex-direction: column;
+        margin-top: 48px;
+        padding: 23px;
+    }
+}
