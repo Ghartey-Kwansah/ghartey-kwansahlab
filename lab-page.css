@@ -1,0 +1,427 @@
+/* =====================================================
+   GGK LAB MEMBERS PAGE
+   This stylesheet is scoped to lab.html.
+   Keep styles.css linked for the site's shared navbar/footer.
+===================================================== */
+
+.lab-page {
+    background: #fff;
+    color: #292936;
+}
+
+/* Hero banner */
+.lab-page .lab-hero {
+    min-height: 270px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 55px 22px;
+    text-align: center;
+    color: #fff;
+    background:
+        linear-gradient(rgba(18, 18, 43, 0.72), rgba(18, 18, 43, 0.78)),
+        url("images/labbg.JPG") center / cover no-repeat;
+}
+
+.lab-page .lab-hero-inner {
+    max-width: 780px;
+}
+
+.lab-page .eyebrow,
+.lab-page .section-kicker {
+    margin: 0 0 9px;
+    color: #7777b5;
+    text-transform: uppercase;
+    letter-spacing: 1.5px;
+    font-size: 12px;
+    font-weight: 700;
+}
+
+.lab-page .lab-hero .eyebrow {
+    color: #d4d4f0;
+}
+
+.lab-page .lab-hero h1 {
+    margin: 0 0 12px;
+    color: #fff;
+    font-size: clamp(30px, 5vw, 44px);
+    line-height: 1.15;
+}
+
+.lab-page .lab-hero p:last-child {
+    max-width: 650px;
+    margin: 0 auto;
+    color: #f0f0f5;
+    line-height: 1.7;
+    font-size: 16px;
+}
+
+/* Main content */
+.lab-page .lab-members-page {
+    width: min(1180px, 92%);
+    margin: 0 auto;
+    padding: 42px 0 65px;
+}
+
+.lab-page .lab-intro {
+    max-width: 780px;
+    margin: 0 auto 55px;
+    text-align: center;
+}
+
+.lab-page .lab-intro h2 {
+    margin: 0 0 12px;
+    color: #1b1b32;
+    font-size: 28px;
+}
+
+.lab-page .lab-intro p,
+.lab-page .section-description {
+    color: #626270;
+    line-height: 1.75;
+    margin: 0;
+}
+
+.lab-page .member-section {
+    margin: 0 0 58px;
+}
+
+.lab-page .section-heading {
+    display: flex;
+    align-items: end;
+    justify-content: space-between;
+    margin-bottom: 12px;
+    border-bottom: 1px solid #e8e8ef;
+    padding-bottom: 12px;
+}
+
+.lab-page .section-heading h2 {
+    margin: 0;
+    color: #1b1b32;
+    text-align: left;
+    font-size: 25px;
+}
+
+.lab-page .section-kicker {
+    margin-bottom: 6px;
+}
+
+.lab-page .section-description {
+    max-width: 780px;
+    margin-bottom: 24px;
+    font-size: 14px;
+}
+
+/* Cards and grids */
+.lab-page .leadership-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 26px;
+    max-width: 850px;
+    margin: 24px auto 0;
+}
+
+.lab-page .member-grid {
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 22px;
+}
+
+.lab-page .member-card {
+    min-width: 0;
+    overflow: hidden;
+    background: #fff;
+    border: 1px solid #ededf2;
+    border-radius: 10px;
+    box-shadow: 0 3px 12px rgba(20, 20, 50, 0.07);
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.lab-page .member-card:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 8px 20px rgba(20, 20, 50, 0.12);
+}
+
+.lab-page .member-card > img,
+.lab-page .member-photo-link img {
+    display: block;
+    width: 100%;
+    height: 225px;
+    object-fit: cover;
+    object-position: center 25%;
+    background: #f0f0f4;
+}
+
+.lab-page .member-photo-link {
+    display: block;
+}
+
+.lab-page .leadership-card > img,
+.lab-page .leadership-card .member-photo-link img {
+    height: 320px;
+}
+
+.lab-page .member-info {
+    padding: 17px 16px 19px;
+}
+
+.lab-page .member-info h3 {
+    margin: 0 0 8px;
+    color: #1b1b32;
+    text-align: left;
+    font-size: 16px;
+    line-height: 1.4;
+}
+
+.lab-page .member-role {
+    margin: 6px 0;
+    color: #30304a;
+    font-size: 13px;
+    font-weight: 700;
+    line-height: 1.5;
+}
+
+.lab-page .member-qualification,
+.lab-page .member-interests {
+    margin: 7px 0;
+    color: #666674;
+    font-size: 13px;
+    line-height: 1.6;
+}
+
+.lab-page .profile-link {
+    display: inline-block;
+    margin-top: 10px;
+    color: #34346b;
+    font-size: 13px;
+    font-weight: 700;
+    text-decoration: none;
+}
+
+.lab-page .profile-link:hover {
+    text-decoration: underline;
+}
+
+/* Project-student year accordions */
+.lab-page .student-accordion {
+    max-width: 900px;
+}
+
+.lab-page .student-year {
+    margin: 0 0 10px;
+    overflow: hidden;
+    border: 1px solid #e6e6ed;
+    border-radius: 7px;
+    background: #fff;
+}
+
+.lab-page .student-year summary {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 15px;
+    padding: 16px 19px;
+    color: #1b1b32;
+    background: #f5f5f9;
+    cursor: pointer;
+    font-weight: 700;
+    list-style: none;
+}
+
+.lab-page .student-year summary::-webkit-details-marker {
+    display: none;
+}
+
+.lab-page .student-year summary::after {
+    content: "+";
+    color: #45457b;
+    font-size: 22px;
+    line-height: 1;
+}
+
+.lab-page .student-year[open] summary::after {
+    content: "−";
+}
+
+.lab-page .student-count {
+    margin-left: auto;
+    color: #777785;
+    font-size: 12px;
+    font-weight: 400;
+}
+
+.lab-page .student-year ul {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 4px 28px;
+    margin: 0;
+    padding: 17px 25px 20px 42px;
+    color: #555563;
+    line-height: 1.7;
+    font-size: 14px;
+}
+
+/* Mobile navigation overrides */
+.lab-page .opensidenav {
+    display: none;
+}
+
+.lab-page .sidenav {
+    z-index: 1001;
+    transition: transform 0.3s ease;
+    transform: translateX(-100%);
+    width: 270px;
+    max-width: 85vw;
+    padding-top: 60px;
+}
+
+.lab-page .sidenav.sidenav-open {
+    transform: translateX(0);
+    width: 270px;
+}
+
+.lab-page .sidenav .closebtn {
+    background: none;
+    border: 0;
+    color: #aaa;
+    cursor: pointer;
+}
+
+.lab-page .nav-overlay {
+    display: none;
+}
+
+.lab-page .nav-overlay.overlay-visible {
+    display: block;
+    position: fixed;
+    inset: 0;
+    z-index: 1000;
+    background: rgba(0, 0, 0, 0.45);
+}
+
+/* Responsive layouts */
+@media (max-width: 1000px) {
+    .lab-page .member-grid {
+        grid-template-columns: repeat(3, minmax(0, 1fr));
+    }
+}
+
+@media (max-width: 767px) {
+    .lab-page .navbar {
+        display: none;
+    }
+
+    .lab-page .opensidenav {
+        display: block;
+        position: absolute;
+        top: 15px;
+        left: 17px;
+        z-index: 1002;
+        padding: 5px 9px;
+        border: 0;
+        border-radius: 4px;
+        background: rgba(255, 255, 255, 0.92);
+        color: #1b1b32;
+        font-size: 30px;
+        line-height: 1.2;
+        cursor: pointer;
+    }
+
+    .lab-page .lab-hero {
+        min-height: 245px;
+        padding: 70px 20px 40px;
+    }
+
+    .lab-page .lab-members-page {
+        width: 90%;
+        padding-top: 32px;
+    }
+
+    .lab-page .member-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 15px;
+    }
+
+    .lab-page .member-card > img,
+    .lab-page .member-photo-link img {
+        height: 190px;
+    }
+
+    .lab-page .leadership-card > img,
+    .lab-page .leadership-card .member-photo-link img {
+        height: 260px;
+    }
+
+    .lab-page .member-info {
+        padding: 14px 12px 16px;
+    }
+
+    .lab-page .section-heading h2 {
+        font-size: 22px;
+    }
+
+    .lab-page .lab-intro {
+        margin-bottom: 42px;
+    }
+
+    .lab-page .member-section {
+        margin-bottom: 45px;
+    }
+
+    .lab-page .student-year ul {
+        grid-template-columns: 1fr;
+    }
+
+    .lab-page .foot {
+        flex-direction: column;
+        gap: 12px;
+        padding: 28px 20px;
+    }
+
+    .lab-page .foot .address,
+    .lab-page .foot .copyright,
+    .lab-page .foot .office {
+        width: 100%;
+        margin: 0;
+        text-align: center;
+    }
+}
+
+@media (max-width: 480px) {
+    .lab-page .leadership-grid {
+        grid-template-columns: 1fr;
+        max-width: 360px;
+    }
+
+    .lab-page .member-grid {
+        gap: 12px;
+    }
+
+    .lab-page .member-card > img,
+    .lab-page .member-photo-link img {
+        height: 165px;
+    }
+
+    .lab-page .leadership-card > img,
+    .lab-page .leadership-card .member-photo-link img {
+        height: 280px;
+    }
+
+    .lab-page .member-info h3 {
+        font-size: 14px;
+    }
+
+    .lab-page .member-role,
+    .lab-page .member-qualification,
+    .lab-page .member-interests {
+        font-size: 12px;
+    }
+
+    .lab-page .lab-intro h2 {
+        font-size: 24px;
+    }
+
+    .lab-page .section-heading h2 {
+        font-size: 20px;
+    }
+}
